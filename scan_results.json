@@ -1,14 +1,14 @@
 {
-  "scan_time": "2026-12-01T04:23:52.983521",
+  "scan_time": "2026-12-04T13:39:33.700803",
   "mode": "normal",
   "total_scanned": 144,
-  "summary": "扫描完成: 发现 144 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16711, 评分6.5)",
+  "summary": "扫描完成: 发现 144 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16733, 评分6.5)",
   "new_projects": [
     {
       "name": "FreshRSS/FreshRSS",
       "description": "A free, self-hostable news aggregator…",
       "url": "https://github.com/FreshRSS/FreshRSS",
-      "stars": 16711,
+      "stars": 16733,
       "language": "PHP",
       "topics": [
         "feed",
@@ -21,11 +21,11 @@
         "self-hosted",
         "websub"
       ],
-      "updated_at": "2026-12-01T01:17:11Z",
+      "updated_at": "2026-12-04T13:17:48Z",
       "homepage": "https://freshrss.org",
       "score": 6.5,
       "reasons": [
-        "⭐16711",
+        "⭐16733",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -37,7 +37,7 @@
       "name": "Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 15486,
+      "stars": 15663,
       "language": "Python",
       "topics": [
         "aggregator",
@@ -49,11 +49,11 @@
         "python",
         "webhook"
       ],
-      "updated_at": "2026-12-01T03:25:58Z",
+      "updated_at": "2026-12-04T13:34:24Z",
       "homepage": "https://www.horizon1123.top",
       "score": 6.5,
       "reasons": [
-        "⭐15486",
+        "⭐15663",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -65,7 +65,7 @@
       "name": "marc-shade/world-intel-mcp",
       "description": "160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.",
       "url": "https://github.com/marc-shade/world-intel-mcp",
-      "stars": 1092,
+      "stars": 1097,
       "language": "Python",
       "topics": [
         "ai-tools",
@@ -89,11 +89,11 @@
         "space-weather",
         "threat-intelligence"
       ],
-      "updated_at": "2026-11-30T12:45:44Z",
+      "updated_at": "2026-12-03T04:57:20Z",
       "homepage": "",
       "score": 6.5,
       "reasons": [
-        "⭐1092",
+        "⭐1097",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -105,7 +105,7 @@
       "name": "CharlesPikachu/DecryptLogin",
       "description": "DecryptLogin: APIs for loginning some websites by using requests.",
       "url": "https://github.com/CharlesPikachu/DecryptLogin",
-      "stars": 2849,
+      "stars": 2850,
       "language": "Python",
       "topics": [
         "12306",
@@ -129,11 +129,11 @@
         "xiaomi",
         "zhihu"
       ],
-      "updated_at": "2026-12-01T01:11:21Z",
+      "updated_at": "2026-12-02T23:04:34Z",
       "homepage": "https://httpsgithubcomcharlespikachudecryptlogin.readthedocs.io/zh/latest/",
       "score": 6.5,
       "reasons": [
-        "⭐2849",
+        "⭐2850",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -145,7 +145,7 @@
       "name": "Johnserf-Seed/f2",
       "description": "High-speed downloader for multiple platforms",
       "url": "https://github.com/Johnserf-Seed/f2",
-      "stars": 2764,
+      "stars": 2765,
       "language": "Python",
       "topics": [
         "api",
@@ -159,11 +159,11 @@
         "twitter",
         "weibo"
       ],
-      "updated_at": "2026-12-01T03:05:40Z",
+      "updated_at": "2026-12-01T20:34:49Z",
       "homepage": "http://f2.wiki/",
       "score": 6.5,
       "reasons": [
-        "⭐2764",
+        "⭐2765",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -175,7 +175,7 @@
       "name": "Evil0ctal/Douyin_TikTok_Download_API",
       "description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
       "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "stars": 21656,
+      "stars": 21729,
       "language": "Python",
       "topics": [
         "bilibili",
@@ -199,11 +199,11 @@
         "video-downloader",
         "web-scraping"
       ],
-      "updated_at": "2026-12-01T03:49:15Z",
+      "updated_at": "2026-12-04T13:24:52Z",
       "homepage": "https://douyin.wtf",
       "score": 6.5,
       "reasons": [
-        "⭐21656",
+        "⭐21729",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -215,7 +215,7 @@
       "name": "JoeanAmier/TikTokDownloader",
       "description": "抖音 / TikTok 平台作品下载/数据采集工具",
       "url": "https://github.com/JoeanAmier/TikTokDownloader",
-      "stars": 17813,
+      "stars": 17910,
       "language": "JavaScript",
       "topics": [
         "api",
@@ -236,11 +236,11 @@
         "windows",
         "xlsx"
       ],
-      "updated_at": "2026-12-01T03:41:23Z",
+      "updated_at": "2026-12-04T13:28:29Z",
       "homepage": "https://discord.com/invite/ZYtmgKud9Y",
       "score": 6.5,
       "reasons": [
-        "⭐17813",
+        "⭐17910",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -252,7 +252,7 @@
       "name": "iszhouhua/social-media-copilot",
       "description": "社媒助手开源版 - 小红书、抖音、快手等平台数据采集的浏览器插件，可通过API调用，支持Docker部署。",
       "url": "https://github.com/iszhouhua/social-media-copilot",
-      "stars": 1409,
+      "stars": 1411,
       "language": "TypeScript",
       "topics": [
         "browser-extension",
@@ -262,11 +262,11 @@
         "social-media-copilot",
         "xiaohongshu"
       ],
-      "updated_at": "2026-11-30T07:24:53Z",
+      "updated_at": "2026-12-03T03:33:47Z",
       "homepage": "https://socialext.com/open-source",
       "score": 6.5,
       "reasons": [
-        "⭐1409",
+        "⭐1411",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -278,7 +278,7 @@
       "name": "everyinfra/everyinfra-agent-plugins",
       "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 750 data APIs across 110 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
       "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "stars": 1062,
+      "stars": 1254,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -302,11 +302,11 @@
         "xiaohongshu",
         "youtube-api"
       ],
-      "updated_at": "2026-12-01T03:54:29Z",
+      "updated_at": "2026-12-04T13:35:20Z",
       "homepage": "https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=listing_2026q4&utm_content=everyinfra-agent-plugins",
       "score": 6.5,
       "reasons": [
-        "⭐1062",
+        "⭐1254",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -328,7 +328,7 @@
         "reddit",
         "reddit-api"
       ],
-      "updated_at": "2026-11-30T22:20:29Z",
+      "updated_at": "2026-12-03T00:14:26Z",
       "homepage": "https://praw.readthedocs.io",
       "score": 6.5,
       "reasons": [
@@ -365,7 +365,7 @@
       "name": "kurtmckee/feedparser",
       "description": "Parse feeds in Python",
       "url": "https://github.com/kurtmckee/feedparser",
-      "stars": 2458,
+      "stars": 2461,
       "language": "Python",
       "topics": [
         "atom",
@@ -374,11 +374,11 @@
         "rdf",
         "rss"
       ],
-      "updated_at": "2026-11-25T04:10:57Z",
+      "updated_at": "2026-12-04T08:27:30Z",
       "homepage": "https://feedparser.readthedocs.io",
       "score": 6.5,
       "reasons": [
-        "⭐2458",
+        "⭐2461",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -408,7 +408,7 @@
       "name": "oxylabs/google-news-scraper",
       "description": "Use Google News Scraper API to obtain the latest global news for your project, including a wide range of sources, headlines, URLs, and publication dates from the Google News platform.",
       "url": "https://github.com/oxylabs/google-news-scraper",
-      "stars": 3389,
+      "stars": 3388,
       "language": "Python",
       "topics": [
         "api-for-google-news",
@@ -424,11 +424,11 @@
         "news-scraper-api",
         "scraper-api"
       ],
-      "updated_at": "2026-11-30T12:37:25Z",
+      "updated_at": "2026-12-02T12:32:00Z",
       "homepage": "https://oxylabs.io/products/scraper-api/serp/google?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=google-news-scraper-github&transaction_id=102c8d36f7f0d0e5797b8f26152160",
       "score": 6.0,
       "reasons": [
-        "⭐3389",
+        "⭐3388",
         "🟢活跃",
         "📝有描述",
         "🏷️12标签"
@@ -463,7 +463,7 @@
         "ai",
         "productivity"
       ],
-      "updated_at": "2026-11-18T12:44:47Z",
+      "updated_at": "2026-12-04T09:48:22Z",
       "homepage": "",
       "score": 5.5,
       "reasons": [
@@ -479,7 +479,7 @@
       "name": "tt-rss/tt-rss",
       "description": "A free, flexible, open-source, web-based news feed (RSS/Atom/other) reader and aggregator.",
       "url": "https://github.com/tt-rss/tt-rss",
-      "stars": 895,
+      "stars": 897,
       "language": "PHP",
       "topics": [
         "rss",
@@ -488,11 +488,11 @@
         "tt-rss",
         "ttrss"
       ],
-      "updated_at": "2026-11-29T15:53:18Z",
+      "updated_at": "2026-12-04T09:55:59Z",
       "homepage": "",
       "score": 5.5,
       "reasons": [
-        "⭐895",
+        "⭐897",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -511,7 +511,7 @@
         "news-reader",
         "rss"
       ],
-      "updated_at": "2026-11-26T20:15:07Z",
+      "updated_at": "2026-12-01T13:41:12Z",
       "homepage": "https://sr.ht/~cedric/newspipe",
       "score": 5.5,
       "reasons": [
@@ -527,7 +527,7 @@
       "name": "NoblerWorks-HQ/IRONSIGHT",
       "description": "Real-time OSINT command center for the Iran/Israel and Russia/Ukraine theaters — 50+ live open-source intelligence sources (news, Telegram, military aircraft & naval tracking, missile alerts, prediction & defense markets) in one dashboard. No API keys. Free. Next.js + TypeScript.",
       "url": "https://github.com/NoblerWorks-HQ/IRONSIGHT",
-      "stars": 688,
+      "stars": 692,
       "language": "TypeScript",
       "topics": [
         "dashboard",
@@ -549,11 +549,11 @@
         "typescript",
         "ukraine"
       ],
-      "updated_at": "2026-11-30T12:52:51Z",
+      "updated_at": "2026-12-04T09:23:07Z",
       "homepage": "https://ironsight.noblerworks.com/",
       "score": 5.5,
       "reasons": [
-        "⭐688",
+        "⭐692",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -565,7 +565,7 @@
       "name": "TikHub/TikHub-API-Python-SDK",
       "description": "High-performance asynchronous Douyin(抖音) TikTok Xiaohongshu(小红书) Kuaishou(快手) Weibo(微博) Instagram YouTube(油管) Twitter(X) Captcha Solver(验证码解决器) Temp Mail(临时邮箱) API(接口).",
       "url": "https://github.com/TikHub/TikHub-API-Python-SDK",
-      "stars": 952,
+      "stars": 953,
       "language": "Python",
       "topics": [
         "api",
@@ -585,11 +585,11 @@
         "xiaohongshu",
         "xiguashipin"
       ],
-      "updated_at": "2026-11-27T15:10:17Z",
+      "updated_at": "2026-12-02T17:35:19Z",
       "homepage": "https://pypi.org/project/tikhub/",
       "score": 5.5,
       "reasons": [
-        "⭐952",
+        "⭐953",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
