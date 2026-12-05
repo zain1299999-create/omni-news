@@ -1,14 +1,14 @@
 {
-  "scan_time": "2026-12-04T13:39:33.700803",
+  "scan_time": "2026-12-05T10:04:24.297955",
   "mode": "normal",
   "total_scanned": 144,
-  "summary": "扫描完成: 发现 144 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16733, 评分6.5)",
+  "summary": "扫描完成: 发现 144 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16725, 评分6.5)",
   "new_projects": [
     {
       "name": "FreshRSS/FreshRSS",
       "description": "A free, self-hostable news aggregator…",
       "url": "https://github.com/FreshRSS/FreshRSS",
-      "stars": 16733,
+      "stars": 16725,
       "language": "PHP",
       "topics": [
         "feed",
@@ -21,11 +21,11 @@
         "self-hosted",
         "websub"
       ],
-      "updated_at": "2026-12-04T13:17:48Z",
+      "updated_at": "2026-12-05T06:43:56Z",
       "homepage": "https://freshrss.org",
       "score": 6.5,
       "reasons": [
-        "⭐16733",
+        "⭐16725",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -37,7 +37,7 @@
       "name": "Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 15663,
+      "stars": 15691,
       "language": "Python",
       "topics": [
         "aggregator",
@@ -49,11 +49,11 @@
         "python",
         "webhook"
       ],
-      "updated_at": "2026-12-04T13:34:24Z",
+      "updated_at": "2026-12-05T09:51:39Z",
       "homepage": "https://www.horizon1123.top",
       "score": 6.5,
       "reasons": [
-        "⭐15663",
+        "⭐15691",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -145,7 +145,7 @@
       "name": "Johnserf-Seed/f2",
       "description": "High-speed downloader for multiple platforms",
       "url": "https://github.com/Johnserf-Seed/f2",
-      "stars": 2765,
+      "stars": 2764,
       "language": "Python",
       "topics": [
         "api",
@@ -159,11 +159,11 @@
         "twitter",
         "weibo"
       ],
-      "updated_at": "2026-12-01T20:34:49Z",
+      "updated_at": "2026-12-04T21:33:53Z",
       "homepage": "http://f2.wiki/",
       "score": 6.5,
       "reasons": [
-        "⭐2765",
+        "⭐2764",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -175,7 +175,7 @@
       "name": "Evil0ctal/Douyin_TikTok_Download_API",
       "description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
       "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "stars": 21729,
+      "stars": 21747,
       "language": "Python",
       "topics": [
         "bilibili",
@@ -199,11 +199,11 @@
         "video-downloader",
         "web-scraping"
       ],
-      "updated_at": "2026-12-04T13:24:52Z",
+      "updated_at": "2026-12-05T10:02:41Z",
       "homepage": "https://douyin.wtf",
       "score": 6.5,
       "reasons": [
-        "⭐21729",
+        "⭐21747",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -215,7 +215,7 @@
       "name": "JoeanAmier/TikTokDownloader",
       "description": "抖音 / TikTok 平台作品下载/数据采集工具",
       "url": "https://github.com/JoeanAmier/TikTokDownloader",
-      "stars": 17910,
+      "stars": 17922,
       "language": "JavaScript",
       "topics": [
         "api",
@@ -236,11 +236,11 @@
         "windows",
         "xlsx"
       ],
-      "updated_at": "2026-12-04T13:28:29Z",
+      "updated_at": "2026-12-05T08:22:20Z",
       "homepage": "https://discord.com/invite/ZYtmgKud9Y",
       "score": 6.5,
       "reasons": [
-        "⭐17910",
+        "⭐17922",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -278,7 +278,7 @@
       "name": "everyinfra/everyinfra-agent-plugins",
       "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 750 data APIs across 110 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
       "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "stars": 1254,
+      "stars": 1284,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -302,11 +302,11 @@
         "xiaohongshu",
         "youtube-api"
       ],
-      "updated_at": "2026-12-04T13:35:20Z",
+      "updated_at": "2026-12-05T09:35:10Z",
       "homepage": "https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=listing_2026q4&utm_content=everyinfra-agent-plugins",
       "score": 6.5,
       "reasons": [
-        "⭐1254",
+        "⭐1284",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -318,7 +318,7 @@
       "name": "praw-dev/praw",
       "description": "PRAW, an acronym for \"Python Reddit API Wrapper\", is a python package that allows for simple access to Reddit's API.",
       "url": "https://github.com/praw-dev/praw",
-      "stars": 4309,
+      "stars": 4311,
       "language": "Python",
       "topics": [
         "api",
@@ -328,11 +328,11 @@
         "reddit",
         "reddit-api"
       ],
-      "updated_at": "2026-12-03T00:14:26Z",
+      "updated_at": "2026-12-04T14:49:53Z",
       "homepage": "https://praw.readthedocs.io",
       "score": 6.5,
       "reasons": [
-        "⭐4309",
+        "⭐4311",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -365,7 +365,7 @@
       "name": "kurtmckee/feedparser",
       "description": "Parse feeds in Python",
       "url": "https://github.com/kurtmckee/feedparser",
-      "stars": 2461,
+      "stars": 2460,
       "language": "Python",
       "topics": [
         "atom",
@@ -374,11 +374,11 @@
         "rdf",
         "rss"
       ],
-      "updated_at": "2026-12-04T08:27:30Z",
+      "updated_at": "2026-12-05T00:53:59Z",
       "homepage": "https://feedparser.readthedocs.io",
       "score": 6.5,
       "reasons": [
-        "⭐2461",
+        "⭐2460",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -479,7 +479,7 @@
       "name": "tt-rss/tt-rss",
       "description": "A free, flexible, open-source, web-based news feed (RSS/Atom/other) reader and aggregator.",
       "url": "https://github.com/tt-rss/tt-rss",
-      "stars": 897,
+      "stars": 899,
       "language": "PHP",
       "topics": [
         "rss",
@@ -488,11 +488,11 @@
         "tt-rss",
         "ttrss"
       ],
-      "updated_at": "2026-12-04T09:55:59Z",
+      "updated_at": "2026-12-04T21:38:35Z",
       "homepage": "",
       "score": 5.5,
       "reasons": [
-        "⭐897",
+        "⭐899",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -565,7 +565,7 @@
       "name": "TikHub/TikHub-API-Python-SDK",
       "description": "High-performance asynchronous Douyin(抖音) TikTok Xiaohongshu(小红书) Kuaishou(快手) Weibo(微博) Instagram YouTube(油管) Twitter(X) Captcha Solver(验证码解决器) Temp Mail(临时邮箱) API(接口).",
       "url": "https://github.com/TikHub/TikHub-API-Python-SDK",
-      "stars": 953,
+      "stars": 954,
       "language": "Python",
       "topics": [
         "api",
@@ -585,11 +585,11 @@
         "xiaohongshu",
         "xiguashipin"
       ],
-      "updated_at": "2026-12-02T17:35:19Z",
+      "updated_at": "2026-12-05T02:52:22Z",
       "homepage": "https://pypi.org/project/tikhub/",
       "score": 5.5,
       "reasons": [
-        "⭐953",
+        "⭐954",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
