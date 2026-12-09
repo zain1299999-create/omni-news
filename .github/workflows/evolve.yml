@@ -354,21 +354,16 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --staged --quiet || git commit -m "🔢 version bump to ${{ steps.version.outputs.version }}"
+        git diff --staged --quiet || git commit -m "🔢 version bump to ${{ steps.version.outputs.version }}"
           # 同 auto-update：推送前先同步远程，避免并行推送被拒
-          # 工作区可能有未暂存改动（如下载的 scan_results.json），rebase 前用 autoStash 暂存，避免 pull 直接以 128 退出；pull 失败也进重试，不让 bash -e 直接杀掉脚本
           PUSHED=false
           for i in 1 2 3; do
-            if git -c rebase.autoStash=true pull --rebase origin main; then
-              if git push origin main; then
-                PUSHED=true
-                break
-              fi
-              echo "⚠️ 推送被拒，重新同步后重试 ($i/3)"
-            else
-              git rebase --abort 2>/dev/null || true
-              echo "⚠️ 同步远程失败，重试 ($i/3)"
+            git pull --rebase origin main
+            if git push origin main; then
+              PUSHED=true
+              break
             fi
+            echo "⚠️ 推送被拒，重新同步后重试 ($i/3)"
             sleep 5
           done
           if [ "$PUSHED" != "true" ]; then
