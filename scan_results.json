@@ -1,14 +1,14 @@
 {
-  "scan_time": "2026-12-09T00:31:02.339160",
+  "scan_time": "2026-12-10T04:48:41.075045",
   "mode": "normal",
   "total_scanned": 145,
-  "summary": "扫描完成: 发现 145 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16747, 评分6.5)",
+  "summary": "扫描完成: 发现 145 个新项目 | 最佳: FreshRSS/FreshRSS (⭐16754, 评分6.5)",
   "new_projects": [
     {
       "name": "FreshRSS/FreshRSS",
       "description": "A free, self-hostable news aggregator…",
       "url": "https://github.com/FreshRSS/FreshRSS",
-      "stars": 16747,
+      "stars": 16754,
       "language": "PHP",
       "topics": [
         "feed",
@@ -21,11 +21,11 @@
         "self-hosted",
         "websub"
       ],
-      "updated_at": "2026-12-09T00:01:05Z",
+      "updated_at": "2026-12-10T03:33:19Z",
       "homepage": "https://freshrss.org",
       "score": 6.5,
       "reasons": [
-        "⭐16747",
+        "⭐16754",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -37,7 +37,7 @@
       "name": "Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 15796,
+      "stars": 15843,
       "language": "Python",
       "topics": [
         "aggregator",
@@ -49,11 +49,11 @@
         "python",
         "webhook"
       ],
-      "updated_at": "2026-12-09T00:07:02Z",
+      "updated_at": "2026-12-10T02:38:44Z",
       "homepage": "https://www.horizon1123.top",
       "score": 6.5,
       "reasons": [
-        "⭐15796",
+        "⭐15843",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -65,7 +65,7 @@
       "name": "marc-shade/world-intel-mcp",
       "description": "160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.",
       "url": "https://github.com/marc-shade/world-intel-mcp",
-      "stars": 1099,
+      "stars": 1101,
       "language": "Python",
       "topics": [
         "ai-tools",
@@ -89,11 +89,11 @@
         "space-weather",
         "threat-intelligence"
       ],
-      "updated_at": "2026-12-08T20:46:51Z",
+      "updated_at": "2026-12-10T02:36:17Z",
       "homepage": "",
       "score": 6.5,
       "reasons": [
-        "⭐1099",
+        "⭐1101",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -159,7 +159,7 @@
         "twitter",
         "weibo"
       ],
-      "updated_at": "2026-12-06T16:34:27Z",
+      "updated_at": "2026-12-09T10:25:10Z",
       "homepage": "http://f2.wiki/",
       "score": 6.5,
       "reasons": [
@@ -175,7 +175,7 @@
       "name": "Evil0ctal/Douyin_TikTok_Download_API",
       "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
       "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "stars": 21814,
+      "stars": 21837,
       "language": "Python",
       "topics": [
         "crawler",
@@ -198,11 +198,11 @@
         "video-downloader",
         "web-scraping"
       ],
-      "updated_at": "2026-12-08T23:48:47Z",
+      "updated_at": "2026-12-10T04:39:34Z",
       "homepage": "https://douyin.wtf",
       "score": 6.5,
       "reasons": [
-        "⭐21814",
+        "⭐21837",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -214,7 +214,7 @@
       "name": "JoeanAmier/TikTokDownloader",
       "description": "抖音 / TikTok 平台作品下载/数据采集工具",
       "url": "https://github.com/JoeanAmier/TikTokDownloader",
-      "stars": 17983,
+      "stars": 18004,
       "language": "JavaScript",
       "topics": [
         "api",
@@ -235,11 +235,11 @@
         "windows",
         "xlsx"
       ],
-      "updated_at": "2026-12-09T00:29:08Z",
+      "updated_at": "2026-12-10T03:01:17Z",
       "homepage": "https://discord.com/invite/ZYtmgKud9Y",
       "score": 6.5,
       "reasons": [
-        "⭐17983",
+        "⭐18004",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -251,7 +251,7 @@
       "name": "everyinfra/everyinfra-agent-plugins",
       "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 816 data APIs across 114 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
       "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
-      "stars": 1440,
+      "stars": 1508,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -275,11 +275,11 @@
         "xiaohongshu",
         "youtube-api"
       ],
-      "updated_at": "2026-12-08T22:45:46Z",
+      "updated_at": "2026-12-10T04:20:24Z",
       "homepage": "https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=repo&utm_campaign=listing_2026q4&utm_content=everyinfra-agent-plugins",
       "score": 6.5,
       "reasons": [
-        "⭐1440",
+        "⭐1508",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -291,7 +291,7 @@
       "name": "iszhouhua/social-media-copilot",
       "description": "社媒助手开源版 - 小红书、抖音、快手等平台数据采集的浏览器插件，可通过API调用，支持Docker部署。",
       "url": "https://github.com/iszhouhua/social-media-copilot",
-      "stars": 1414,
+      "stars": 1416,
       "language": "TypeScript",
       "topics": [
         "browser-extension",
@@ -301,11 +301,11 @@
         "social-media-copilot",
         "xiaohongshu"
       ],
-      "updated_at": "2026-12-07T06:25:38Z",
+      "updated_at": "2026-12-09T06:09:30Z",
       "homepage": "https://socialext.com/open-source",
       "score": 6.5,
       "reasons": [
-        "⭐1414",
+        "⭐1416",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -423,7 +423,7 @@
         "news-scraper-api",
         "scraper-api"
       ],
-      "updated_at": "2026-12-08T23:02:29Z",
+      "updated_at": "2026-12-09T15:35:04Z",
       "homepage": "https://oxylabs.io/products/scraper-api/serp/google?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=google-news-scraper-github&transaction_id=102c8d36f7f0d0e5797b8f26152160",
       "score": 6.0,
       "reasons": [
@@ -478,7 +478,7 @@
       "name": "tt-rss/tt-rss",
       "description": "A free, flexible, open-source, web-based news feed (RSS/Atom/other) reader and aggregator.",
       "url": "https://github.com/tt-rss/tt-rss",
-      "stars": 899,
+      "stars": 901,
       "language": "PHP",
       "topics": [
         "rss",
@@ -487,11 +487,11 @@
         "tt-rss",
         "ttrss"
       ],
-      "updated_at": "2026-12-08T18:21:22Z",
+      "updated_at": "2026-12-09T19:17:33Z",
       "homepage": "",
       "score": 5.5,
       "reasons": [
-        "⭐899",
+        "⭐901",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -503,18 +503,18 @@
       "name": "cedricbonhomme/newspipe",
       "description": "A self-hosted web news aggregator — own your feeds, your data, and your reading.",
       "url": "https://github.com/cedricbonhomme/newspipe",
-      "stars": 501,
+      "stars": 502,
       "language": "Python",
       "topics": [
         "news-aggregator",
         "news-reader",
         "rss"
       ],
-      "updated_at": "2026-12-01T13:41:12Z",
+      "updated_at": "2026-12-09T15:15:54Z",
       "homepage": "https://sr.ht/~cedric/newspipe",
       "score": 5.5,
       "reasons": [
-        "⭐501",
+        "⭐502",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
@@ -564,7 +564,7 @@
       "name": "TikHub/TikHub-API-Python-SDK",
       "description": "High-performance asynchronous Douyin(抖音) TikTok Xiaohongshu(小红书) Kuaishou(快手) Weibo(微博) Instagram YouTube(油管) Twitter(X) Captcha Solver(验证码解决器) Temp Mail(临时邮箱) API(接口).",
       "url": "https://github.com/TikHub/TikHub-API-Python-SDK",
-      "stars": 957,
+      "stars": 962,
       "language": "Python",
       "topics": [
         "api",
@@ -584,11 +584,11 @@
         "xiaohongshu",
         "xiguashipin"
       ],
-      "updated_at": "2026-12-08T05:15:47Z",
+      "updated_at": "2026-12-09T15:27:55Z",
       "homepage": "https://pypi.org/project/tikhub/",
       "score": 5.5,
       "reasons": [
-        "⭐957",
+        "⭐962",
         "🟢活跃",
         "📝有描述",
         "📜有许可",
